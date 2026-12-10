@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "a3b76d71c92c874e27c08adc6a7577f771634b76",
+    "author": "Joan Maspons <joanmaspons@gmail.com>",
+    "time": "2026-11-10T17:16:16Z",
+    "files": 1,
+    "merge": true,
+    "message": "Merge pull request #436 from ropensci/spaceout\n\nmv spaceout repo location in pre-commit-config"
+  },
+  "repo": "https://github.com/ropensci/osmdata",
+  "pkg": "osmdata",
+  "time": "2026-12-10T20:45:30Z"
+}
