@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "aea6aed4cd5adecd6da5980539f029d22671f3a8",
+    "author": "Mark Colley <39366189+M-Colley@users.noreply.github.com>",
+    "time": "2026-12-13T07:27:48Z",
+    "files": 2,
+    "merge": false,
+    "message": "Explain the coverage of available OSM tags (#438)\n\n* Explain the coverage of available OSM tags\n\n* Address review: focus available_tags() docs and keep it quiet"
+  },
+  "repo": "https://github.com/ropensci/osmdata",
+  "pkg": "osmdata",
+  "time": "2026-12-13T08:22:51Z"
+}
